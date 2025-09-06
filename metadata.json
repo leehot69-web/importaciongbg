@@ -1,0 +1,5 @@
+{
+  "name": "DataPort by GBG",
+  "description": "DataPort: A Progressive Web App by GBG to manage imports, calculate dynamic prices, view history, and generate reports using a neumorphism-style UI.",
+  "requestFramePermissions": []
+}
